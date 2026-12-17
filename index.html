@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRAP Design Principles</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Navigation -->
+    <header id="home">
+      <nav class="navbar">
+        <a href="#home" class="logo">
+          <svg class="logo-crown" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 18h18l-2-10-4.5 4L12 5l-2.5 7L5 8l-2 10z"/>
+          </svg>
+          L<span>.</span>S
+        </a>
+
+        <div class="nav-links">
+          <a href="#home" class="active">🏠 Home</a>
+          <a href="#principles">⊞ Principles</a>
+          <a href="#examples">💡 Examples</a>
+          <a href="#about">ℹ About</a>
+        </div>
+
+        <div class="tagline">
+          <span>Design Smarter.</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/>
+          </svg>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-graphic">
+        <svg class="hero-crown" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 18h18l-2-10-4.5 4L12 5l-2.5 7L5 8l-2 10z"/>
+        </svg>
+        <div class="hero-crap">CRAP</div>
+        <div class="hero-subgraphic">Design Principles</div>
+      </div>
+
+      <div class="hero-content">
+        <h1>
+          Design a simple webpage explaining the four
+          <span class="highlight">CRAP</span> design principles.
+        </h1>
+        <p>
+          Learn how Contrast, Repetition, Alignment and Proximity can make your
+          designs cleaner, clearer and more user-friendly.
+        </p>
+        <a href="#principles" class="btn-primary">Explore the Principles →</a>
+      </div>
+    </section>
+
+    <!-- Four Principle Cards -->
+    <section class="principles-section" id="principles">
+      <div class="cards-grid">
+        <!-- 1. Contrast -->
+        <article class="card active-card" data-principle="contrast">
+          <div>
+            <div class="card-header">
+              <div class="badge">1</div>
+              <h2>Contrast</h2>
+            </div>
+            <p>Make important elements stand out.</p>
+          </div>
+          <div class="card-visual">
+            <div class="contrast-demo">
+              <span class="big-a">A</span>
+              <span class="small-a">a</span>
+              <svg class="contrast-sparks" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                <path d="M4 14l6-6M8 18l8-2M6 8l1-5"/>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Repetition -->
+        <article class="card" data-principle="repetition">
+          <div>
+            <div class="card-header">
+              <div class="badge">2</div>
+              <h2>Repetition</h2>
+            </div>
+            <p>Use the same colors, fonts and shapes consistently.</p>
+          </div>
+          <div class="card-visual">
+            <div class="repetition-demo">
+              <div class="rep-item">
+                <div class="rep-box">🎮</div>
+                <div class="rep-bar"></div>
+              </div>
+              <div class="rep-item">
+                <div class="rep-box">👑</div>
+                <div class="rep-bar"></div>
+              </div>
+              <div class="rep-item">
+                <div class="rep-box">⚙️</div>
+                <div class="rep-bar"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Alignment -->
+        <article class="card" data-principle="alignment">
+          <div>
+            <div class="card-header">
+              <div class="badge">3</div>
+              <h2>Alignment</h2>
+            </div>
+            <p>Arrange elements in a neat and organized way.</p>
+          </div>
+          <div class="card-visual">
+            <div class="alignment-demo">
+              <div class="align-img">🖼️</div>
+              <div class="align-divider"></div>
+              <div class="align-lines">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Proximity -->
+        <article class="card" data-principle="proximity">
+          <div>
+            <div class="card-header">
+              <div class="badge">4</div>
+              <h2>Proximity</h2>
+            </div>
+            <p>Keep related elements close together.</p>
+          </div>
+          <div class="card-visual">
+            <div class="proximity-demo">
+              <div class="prox-col">
+                <div class="prox-row">
+                  <div class="prox-icon">🎮</div>
+                  <div class="prox-line"></div>
+                  <div class="prox-pill"></div>
+                </div>
+                <div class="prox-row">
+                  <div class="prox-icon">⚙️</div>
+                  <div class="prox-line"></div>
+                  <div class="prox-pill"></div>
+                </div>
+              </div>
+              <div class="prox-brace">}</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Examples Section -->
+    <section class="examples-section" id="examples">
+      <div class="examples-header">
+        <h2>Interactive Example</h2>
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-principle="contrast">Contrast</button>
+          <button class="tab-btn" data-principle="repetition">Repetition</button>
+          <button class="tab-btn" data-principle="alignment">Alignment</button>
+          <button class="tab-btn" data-principle="proximity">Proximity</button>
+        </div>
+      </div>
+
+      <div class="example-box">
+        <div class="example-card">
+          <h3>❌ Weak Design</h3>
+          <p id="weak-text"></p>
+        </div>
+        <div class="example-card">
+          <h3>✅ Strong Design</h3>
+          <p id="strong-text"></p>
+        </div>
+      </div>
+    <!-- Detailed Principles Breakdown (Added Section) -->
+    <section class="details-section" id="details">
+      <div class="details-header">
+        <h2>Deep Dive Into the Four Principles</h2>
+        <p>Extra notes and practical tips for applying each principle in real layouts.</p>
+      </div>
+
+      <div class="details-list">
+        <article class="detail-item" id="detail-contrast">
+          <div class="detail-badge">1</div>
+          <div class="detail-body">
+            <h3>Contrast — Visual Hierarchy & Focus</h3>
+            <p>
+              Contrast creates clear visual priority so visitors immediately see what matters most before reading everything else. You can build contrast using differences in font size, weight, color brightness, spacing, or shape.
+            </p>
+            <ul>
+              <li>Make main headings noticeably larger and bolder than body paragraphs.</li>
+              <li>Use high-contrast text and buttons against dark or light surfaces for easy reading.</li>
+              <li>Reserve bright accent highlights for key actions rather than every element.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="detail-item" id="detail-repetition">
+          <div class="detail-badge">2</div>
+          <div class="detail-body">
+            <h3>Repetition — Consistency & Brand Identity</h3>
+            <p>
+              Repetition ties separate parts of a page together so the design feels intentional instead of random. Repeating visual patterns helps users predict how elements behave as they scroll.
+            </p>
+            <ul>
+              <li>Keep consistent corner radii, card borders, and spacing across similar components.</li>
+              <li>Reuse the same heading and body typography styles throughout the project.</li>
+              <li>Repeat icons, badges, or color accents to reinforce structure and familiarity.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="detail-item" id="detail-alignment">
+          <div class="detail-badge">3</div>
+          <div class="detail-body">
+            <h3>Alignment — Order & Clean Flow</h3>
+            <p>
+              Alignment connects elements invisibly so the layout looks structured, calm, and deliberate. Even when items are placed in different columns or rows, strong alignment guides the reader's eye cleanly.
+            </p>
+            <ul>
+              <li>Avoid centering or shifting blocks arbitrarily without a clear visual edge.</li>
+              <li>Keep text lines, icons, and cards aligned with grid tracks and container edges.</li>
+              <li>Use consistent left or center alignment to reduce visual clutter.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="detail-item" id="detail-proximity">
+          <div class="detail-badge">4</div>
+          <div class="detail-body">
+            <h3>Proximity — Grouping Related Information</h3>
+            <p>
+              Proximity shows relationships through spacing: elements placed close together belong to the same group, while wider gaps separate unrelated ideas. Good proximity makes dense pages much easier to scan.
+            </p>
+            <ul>
+              <li>Keep each title tightly paired with its own description or icon.</li>
+              <li>Leave clear breathing room between separate cards, sections, and groups.</li>
+              <li>Avoid cramming unrelated notes into tight spaces where boundaries blur.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Footer / About -->
+    <footer id="about">
+      <svg class="footer-crown" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 18h18l-2-10-4.5 4L12 5l-2.5 7L5 8l-2 10z"/>
+      </svg>
+      <div class="footer-line">Good Design Makes A Difference</div>
+    </footer>
+  </div>
+
+  <script src="js.js" defer></script>
+</body>
+</html>
